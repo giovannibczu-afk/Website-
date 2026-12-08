@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KAZIE // AI Question Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="side-bar left"></div>
+  <div class="side-bar right"></div>
+  <div class="side-glow-bg left"></div>
+  <div class="side-glow-bg right"></div>
+
+  <div class="app">
+    <div class="header">
+      <div class="title-group">
+        <h1>KAZIE // AI Question Hub</h1>
+        <p>I-type o i-tap ang itatanong mo sa ibaba</p>
+      </div>
+      <div class="pulse-dot"></div>
+    </div>
+
+    <div class="quick-bar" id="quickBar">
+      <button class="chip" type="button" data-q="Paano mag-practice ng legal hacking?">Legal Hacking</button>
+      <button class="chip" type="button" data-q="Paano mag-run ng local server sa Pydroid 3?">Pydroid Server</button>
+      <button class="chip" type="button" data-q="Ano ang gamit ng Termux at X11?">Termux & X11</button>
+      <button class="chip" type="button" data-q="Paano ayusin ang CSS image size sa Spck Editor?">Spck CSS</button>
+    </div>
+
+    <div class="chat-box" id="chatBox">
+      <div class="msg ai">Handa na ako. Isulat mo dito lahat ng itatanong mo o pumili ng quick topic sa itaas.</div>
+    </div>
+
+    <form class="input-area" id="chatForm">
+      <input type="text" id="questionInput" placeholder="Itanong mo kahit ano dito..." autocomplete="off" required />
+      <button type="submit" class="send-btn">Ask</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
